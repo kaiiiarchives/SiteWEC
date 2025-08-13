@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo de Carros WEC</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <img src="Imagens/Logos/LogoWEC.png" alt="Logo da WEC" class="wec-logo">
+  </header>
+
+  <main>
+    <div class="carousel">
+      <button class="arrow left" onclick="previousCar()">◀</button>
+      
+      <!-- Área com fundo em gradiente -->
+      <div class="car-image-container">
+        <img id="car-image" src="" alt="Carro atual" />
+      </div>
+      
+      <button class="arrow right" onclick="nextCar()">▶</button>
+    </div>
+
+    <!-- Indicadores (bolinhas) -->
+    <div class="dots" id="dots-container"></div>
+
+    <!-- Nome do carro -->
+    <h2 id="car-name">NOME DO CARRO</h2>
+
+    <!-- Informações do carro -->
+    <div class="car-info">
+      <div class="description">
+        <h3>DESCRIÇÃO DO CARRO</h3>
+        <p>Protótipo da Ferrari usado no WEC, classe Hypercar.</p>
+      </div>
+      
+      <div class="specs">
+        <h3>ESPECIFICAÇÕES DO CARRO</h3>
+        <ul>
+          <li>Motor V6 Biturbo</li>
+          <li>Tração integral</li>
+          <li>Sistema híbrido</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
